@@ -1,0 +1,44 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(90%,760px);color:black;background:#f8f5ed;font:18px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif}
+header,footer,nav,.links,.hero{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header,footer{padding:25px 0;border-bottom:1px solid #ddd}
+button{color:inherit}
+a{color:#1855a0;text-decoration:none}
+main p a,.links a{text-decoration:underline;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+
+.brand{font-size:16px;font-weight:bold}
+nav,.links,button,time{font-family:inherit;font-size:16px;line-height:1.5}
+
+[aria-current]{text-decoration:underline;text-underline-offset:7px}
+main{margin:58px 0 74px;min-height:60vh}
+h1{font-size:clamp(32px,5vw,40px);line-height:1.2;margin:0 0 22px}
+h1 span{font-size:.62em;font-weight:400;white-space:nowrap}
+.hero img{width:34%;height:auto;flex:none}
+.hero div{max-width:555px}
+.links{justify-content:flex-start;margin-top:26px;font-weight:bold}
+h2{font-size:22px;margin:44px 0 20px;padding-bottom:8px;border-bottom:1px solid #ddd}
+article{margin:20px 0}
+article p{margin:3px 0}
+time,button{float:right;}
+button{background:transparent;border:1px solid;border-radius:5px;padding:6px 13px;cursor:pointer}
+footer{font-size:14px;border-top:1px solid #ddd;border-bottom:none}
+@media(max-width:720px){
+header{padding:16px 0;gap:12px}
+footer{flex-direction:column;gap:10px;padding:16px 0}
+nav,.links{gap:16px;font-size:14px;flex-wrap:wrap}
+.hero{flex-direction:column}
+.hero img{width:min(100%,280px)}
+main{margin:32px 0}
+time,button{display:block;float:none;margin-bottom:14px}
+body{font-size:16px}
+}
+@media print{
+header,footer,button{display:none}
+body{background:white;font-size:11pt;padding:0}
+main{margin:0}
+h1{font-size:26pt}
+h2{margin:14pt 0 6pt;font-size:16pt}
+article,p{margin:6pt 0}
+article{break-inside:avoid}
+}
